@@ -1,0 +1,1660 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accueil — Prof. Hassan Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  
+<style>@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --navy3:   #1a3260;
+  --gold:    #c9a84c;
+  --gold2:   #e8c97a;
+  --emerald: #10b981;
+  --em-light:#d1fae5;
+  --white:   #ffffff;
+  --gray:    #94a3b8;
+  --light:   #f1f5f9;
+  --card-bg: #0d1f3c;
+  --radius:  14px;
+  --shadow:  0 8px 32px rgba(0,0,0,0.35);
+  --trans:   all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+  padding-top: 72px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── HEADER ── */
+header {
+  position: fixed; top:0; left:0; right:0; z-index:1000;
+  height: 72px;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,.2);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5em;
+}
+.logo {
+  display: flex; align-items: center; gap: .7em;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items:center; justify-content:center;
+  font-size: 1.25rem; font-weight: 900; color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 4px 14px rgba(201,168,76,.4);
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text strong {
+  display: block; font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; color: var(--white);
+}
+.logo-text span { font-size: .72rem; color: var(--gold); letter-spacing: .5px; text-transform: uppercase; }
+
+nav ul { list-style:none; display:flex; gap:.2em; }
+nav a {
+  color: var(--gray); text-decoration:none; font-size:.88rem; font-weight:600;
+  padding: 8px 16px; border-radius: 8px; transition: var(--trans);
+  letter-spacing: .3px;
+}
+nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
+nav a.active {
+  color: var(--navy); background: var(--gold);
+  box-shadow: 0 4px 14px rgba(201,168,76,.35);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 480px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 50%, #0c1e40 100%);
+  padding: 80px 60px;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 50%, rgba(201,168,76,.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(16,185,129,.08) 0%, transparent 60%);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  max-width: 1100px; margin: 0 auto; position: relative; z-index:1; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3);
+  border-radius: 20px; padding: 5px 14px; margin-bottom: 20px;
+  font-size: .78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem; font-weight: 900; line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero p { color: var(--gray); font-size: 1rem; max-width: 440px; margin-bottom: 32px; }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 8px;
+}
+.stat { border-left: 3px solid var(--gold); padding-left: 14px; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); line-height:1; }
+.stat-lbl { font-size: .72rem; color: var(--gray); text-transform: uppercase; letter-spacing: .5px; margin-top:3px; }
+
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-chart {
+  width: 100%; max-width: 340px; aspect-ratio: 1;
+  background: var(--card-bg);
+  border: 1px solid rgba(201,168,76,.2);
+  border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 10px;
+}
+.hero-chart-title { font-size: .78rem; color: var(--gold); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.bar-row { display:flex; align-items:center; gap:10px; }
+.bar-label { font-size:.72rem; color: var(--gray); width:60px; flex-shrink:0; text-align:right; }
+.bar-track { flex:1; height:10px; background:rgba(255,255,255,.06); border-radius:5px; overflow:hidden; }
+.bar-fill { height:100%; border-radius:5px; animation: growBar 1.2s ease forwards; transform-origin:left; }
+@keyframes growBar { from{width:0} }
+.bar-fill.gold    { background: linear-gradient(90deg,var(--gold),var(--gold2)); }
+.bar-fill.em      { background: linear-gradient(90deg,var(--emerald),#34d399); }
+.bar-fill.blue    { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.bar-fill.red     { background: linear-gradient(90deg,#ef4444,#f87171); }
+
+/* ── SECTION ── */
+section { max-width:1100px; margin:60px auto; padding:0 24px; }
+.section-label {
+  font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px;
+  color:var(--gold); font-weight:700; margin-bottom:10px;
+  display:flex; align-items:center; gap:8px;
+}
+.section-label::before { content:''; width:24px; height:2px; background:var(--gold); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem; font-weight:900; margin-bottom:8px;
+}
+.section-sub { color:var(--gray); font-size:.9rem; margin-bottom:40px; }
+
+/* ── CARDS GRID ── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: var(--trans);
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(135deg, rgba(201,168,76,.06) 0%, transparent 60%);
+  opacity:0; transition:var(--trans);
+}
+.card:hover { transform:translateY(-6px); border-color:rgba(201,168,76,.35); box-shadow:0 20px 50px rgba(0,0,0,.4); }
+.card:hover::before { opacity:1; }
+
+.card-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.icon-gold { background:rgba(201,168,76,.15); color:var(--gold); }
+.icon-em   { background:rgba(16,185,129,.12); color:var(--emerald); }
+.icon-blue { background:rgba(59,130,246,.12); color:#60a5fa; }
+.icon-red  { background:rgba(239,68,68,.12); color:#f87171; }
+.icon-pur  { background:rgba(168,85,247,.12); color:#c084fc; }
+
+.card h3 { font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.card p  { font-size:.85rem; color:var(--gray); line-height:1.65; margin-bottom:20px; }
+
+.btn {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:9px 20px; border-radius:8px; border:none;
+  font-size:.84rem; font-weight:700; text-decoration:none;
+  cursor:pointer; transition:var(--trans);
+  letter-spacing:.3px;
+}
+.btn-gold  { background:var(--gold); color:var(--navy); box-shadow:0 4px 14px rgba(201,168,76,.3); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); }
+.btn-em    { background:var(--emerald); color:#fff; box-shadow:0 4px 14px rgba(16,185,129,.3); }
+.btn-em:hover { background:#059669; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--gold); border:1.5px solid var(--gold); }
+.btn-outline:hover { background:rgba(201,168,76,.1); }
+.btn-ghost  { background:rgba(255,255,255,.07); color:var(--white); }
+.btn-ghost:hover { background:rgba(255,255,255,.14); }
+
+/* ── TAG ── */
+.tag {
+  display:inline-block; padding:3px 10px; border-radius:20px;
+  font-size:.7rem; font-weight:700; letter-spacing:.4px;
+  margin-bottom:12px;
+}
+.tag-gold { background:rgba(201,168,76,.15); color:var(--gold); border:1px solid rgba(201,168,76,.3); }
+.tag-em   { background:rgba(16,185,129,.12); color:var(--emerald); border:1px solid rgba(16,185,129,.25); }
+
+/* ── DIVIDER ── */
+hr.divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:60px 0; }
+
+/* ── FADE IN ── */
+.fade-in { opacity:0; transform:translateY(24px); transition:.6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s} .d4{transition-delay:.4s}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--navy2);
+}
+footer p { color:var(--gray); font-size:.85rem; }
+footer strong { color:var(--gold); }
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav ul { display:none; }
+  .hero { padding:40px 24px; }
+  .hero-grid { grid-template-columns:1fr; gap:40px; }
+  .hero h1 { font-size:2rem; }
+  .hero-visual { display:none; }
+  section { padding:0 16px; }
+}</style>
+</head>
+<body>
+
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text">
+      <strong>H. Ghazouani</strong>
+      <span>Économie &amp; Gestion</span>
+    </div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html" class="active">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-grid">
+    <div>
+      <div class="hero-eyebrow"><i class="fas fa-graduation-cap"></i> BTS &amp; Économie 2026</div>
+      <h1>Comprendre<br>l'<em>Économie</em><br>autrement.</h1>
+      <p>Cours structurés, exercices corrigés et ressources pédagogiques pour progresser avec méthode et clarté.</p>
+      <div style="display:flex;gap:12px;flex-wrap:wrap;">
+        <a href="Cours.html" class="btn btn-gold"><i class="fas fa-book-open"></i> Voir les cours</a>
+        <a href="Exercices.html" class="btn btn-ghost"><i class="fas fa-pencil-alt"></i> S'entraîner</a>
+      </div>
+      <div class="hero-stats" style="margin-top:36px;">
+        <div class="stat"><div class="stat-num">12+</div><div class="stat-lbl">Cours</div></div>
+        <div class="stat"><div class="stat-num">30+</div><div class="stat-lbl">Exercices</div></div>
+        <div class="stat"><div class="stat-num">8</div><div class="stat-lbl">Examens</div></div>
+      </div>
+    </div>
+    <div class="hero-visual">
+      <div class="hero-chart">
+        <div class="hero-chart-title"><i class="fas fa-chart-bar"></i> Modules couverts</div>
+        <div class="bar-row"><div class="bar-label">Micro</div><div class="bar-track"><div class="bar-fill gold" style="width:90%"></div></div></div>
+        <div class="bar-row"><div class="bar-label">Macro</div><div class="bar-track"><div class="bar-fill em" style="width:82%"></div></div></div>
+        <div class="bar-row"><div class="bar-label">Stats</div><div class="bar-track"><div class="bar-fill blue" style="width:74%"></div></div></div>
+        <div class="bar-row"><div class="bar-label">Finance</div><div class="bar-track"><div class="bar-fill red" style="width:66%"></div></div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- SECTIONS CARD -->
+<section>
+  <div class="section-label">Contenu du site</div>
+  <div class="section-title">Tout ce qu'il vous faut</div>
+  <div class="section-sub">Naviguez entre les sections selon vos besoins.</div>
+
+  <div class="cards-grid">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-gold"><i class="fas fa-book-open"></i></div>
+      <span class="tag tag-gold">3 modules</span>
+      <h3>Cours</h3>
+      <p>Microéconomie, Macroéconomie, Statistiques — des leçons claires avec exemples et schémas.</p>
+      <a href="Cours.html" class="btn btn-gold"><i class="fas fa-arrow-right"></i> Accéder</a>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-pencil-alt"></i></div>
+      <span class="tag tag-em">Corrigés inclus</span>
+      <h3>Exercices</h3>
+      <p>Des séries d'exercices progressifs avec corrigés détaillés pour maîtriser chaque notion.</p>
+      <a href="Exercices.html" class="btn btn-em"><i class="fas fa-arrow-right"></i> Accéder</a>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-blue"><i class="fas fa-file-alt"></i></div>
+      <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);">Annales</span>
+      <h3>Examens</h3>
+      <p>Examens des années précédentes avec corrections détaillées pour s'entraîner dans les conditions réelles.</p>
+      <a href="Examens.html" class="btn btn-ghost"><i class="fas fa-arrow-right"></i> Accéder</a>
+    </div>
+    <div class="card fade-in d4">
+      <div class="card-icon icon-pur"><i class="fas fa-bookmark"></i></div>
+      <span class="tag" style="background:rgba(168,85,247,.12);color:#c084fc;border:1px solid rgba(168,85,247,.25);">Liens utiles</span>
+      <h3>Ressources</h3>
+      <p>Livres recommandés, vidéos, articles et sites de référence pour approfondir votre étude.</p>
+      <a href="Ressources.html" class="btn btn-outline"><i class="fas fa-arrow-right"></i> Accéder</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+
+<footer>
+  <p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion · Tous droits réservés</p>
+</footer>
+
+<script>
+  const ob = new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body>
+</html>
+
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cours — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero { background:linear-gradient(135deg,var(--navy2),#0c2048); padding:60px 24px 50px; text-align:center; border-bottom:1px solid rgba(201,168,76,.15); }
+    .page-hero .tag-gold { margin-bottom:14px; }
+    .page-hero h1 { font-family:'Playfair Display',serif; font-size:2.6rem; font-weight:900; margin-bottom:12px; }
+    .page-hero h1 em { color:var(--gold); font-style:normal; }
+    .page-hero p { color:var(--gray); max-width:500px; margin:0 auto; }
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --navy3:   #1a3260;
+  --gold:    #c9a84c;
+  --gold2:   #e8c97a;
+  --emerald: #10b981;
+  --em-light:#d1fae5;
+  --white:   #ffffff;
+  --gray:    #94a3b8;
+  --light:   #f1f5f9;
+  --card-bg: #0d1f3c;
+  --radius:  14px;
+  --shadow:  0 8px 32px rgba(0,0,0,0.35);
+  --trans:   all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+  padding-top: 72px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── HEADER ── */
+header {
+  position: fixed; top:0; left:0; right:0; z-index:1000;
+  height: 72px;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,.2);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5em;
+}
+.logo {
+  display: flex; align-items: center; gap: .7em;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items:center; justify-content:center;
+  font-size: 1.25rem; font-weight: 900; color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 4px 14px rgba(201,168,76,.4);
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text strong {
+  display: block; font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; color: var(--white);
+}
+.logo-text span { font-size: .72rem; color: var(--gold); letter-spacing: .5px; text-transform: uppercase; }
+
+nav ul { list-style:none; display:flex; gap:.2em; }
+nav a {
+  color: var(--gray); text-decoration:none; font-size:.88rem; font-weight:600;
+  padding: 8px 16px; border-radius: 8px; transition: var(--trans);
+  letter-spacing: .3px;
+}
+nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
+nav a.active {
+  color: var(--navy); background: var(--gold);
+  box-shadow: 0 4px 14px rgba(201,168,76,.35);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 480px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 50%, #0c1e40 100%);
+  padding: 80px 60px;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 50%, rgba(201,168,76,.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(16,185,129,.08) 0%, transparent 60%);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  max-width: 1100px; margin: 0 auto; position: relative; z-index:1; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3);
+  border-radius: 20px; padding: 5px 14px; margin-bottom: 20px;
+  font-size: .78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem; font-weight: 900; line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero p { color: var(--gray); font-size: 1rem; max-width: 440px; margin-bottom: 32px; }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 8px;
+}
+.stat { border-left: 3px solid var(--gold); padding-left: 14px; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); line-height:1; }
+.stat-lbl { font-size: .72rem; color: var(--gray); text-transform: uppercase; letter-spacing: .5px; margin-top:3px; }
+
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-chart {
+  width: 100%; max-width: 340px; aspect-ratio: 1;
+  background: var(--card-bg);
+  border: 1px solid rgba(201,168,76,.2);
+  border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 10px;
+}
+.hero-chart-title { font-size: .78rem; color: var(--gold); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.bar-row { display:flex; align-items:center; gap:10px; }
+.bar-label { font-size:.72rem; color: var(--gray); width:60px; flex-shrink:0; text-align:right; }
+.bar-track { flex:1; height:10px; background:rgba(255,255,255,.06); border-radius:5px; overflow:hidden; }
+.bar-fill { height:100%; border-radius:5px; animation: growBar 1.2s ease forwards; transform-origin:left; }
+@keyframes growBar { from{width:0} }
+.bar-fill.gold    { background: linear-gradient(90deg,var(--gold),var(--gold2)); }
+.bar-fill.em      { background: linear-gradient(90deg,var(--emerald),#34d399); }
+.bar-fill.blue    { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.bar-fill.red     { background: linear-gradient(90deg,#ef4444,#f87171); }
+
+/* ── SECTION ── */
+section { max-width:1100px; margin:60px auto; padding:0 24px; }
+.section-label {
+  font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px;
+  color:var(--gold); font-weight:700; margin-bottom:10px;
+  display:flex; align-items:center; gap:8px;
+}
+.section-label::before { content:''; width:24px; height:2px; background:var(--gold); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem; font-weight:900; margin-bottom:8px;
+}
+.section-sub { color:var(--gray); font-size:.9rem; margin-bottom:40px; }
+
+/* ── CARDS GRID ── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: var(--trans);
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(135deg, rgba(201,168,76,.06) 0%, transparent 60%);
+  opacity:0; transition:var(--trans);
+}
+.card:hover { transform:translateY(-6px); border-color:rgba(201,168,76,.35); box-shadow:0 20px 50px rgba(0,0,0,.4); }
+.card:hover::before { opacity:1; }
+
+.card-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.icon-gold { background:rgba(201,168,76,.15); color:var(--gold); }
+.icon-em   { background:rgba(16,185,129,.12); color:var(--emerald); }
+.icon-blue { background:rgba(59,130,246,.12); color:#60a5fa; }
+.icon-red  { background:rgba(239,68,68,.12); color:#f87171; }
+.icon-pur  { background:rgba(168,85,247,.12); color:#c084fc; }
+
+.card h3 { font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.card p  { font-size:.85rem; color:var(--gray); line-height:1.65; margin-bottom:20px; }
+
+.btn {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:9px 20px; border-radius:8px; border:none;
+  font-size:.84rem; font-weight:700; text-decoration:none;
+  cursor:pointer; transition:var(--trans);
+  letter-spacing:.3px;
+}
+.btn-gold  { background:var(--gold); color:var(--navy); box-shadow:0 4px 14px rgba(201,168,76,.3); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); }
+.btn-em    { background:var(--emerald); color:#fff; box-shadow:0 4px 14px rgba(16,185,129,.3); }
+.btn-em:hover { background:#059669; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--gold); border:1.5px solid var(--gold); }
+.btn-outline:hover { background:rgba(201,168,76,.1); }
+.btn-ghost  { background:rgba(255,255,255,.07); color:var(--white); }
+.btn-ghost:hover { background:rgba(255,255,255,.14); }
+
+/* ── TAG ── */
+.tag {
+  display:inline-block; padding:3px 10px; border-radius:20px;
+  font-size:.7rem; font-weight:700; letter-spacing:.4px;
+  margin-bottom:12px;
+}
+.tag-gold { background:rgba(201,168,76,.15); color:var(--gold); border:1px solid rgba(201,168,76,.3); }
+.tag-em   { background:rgba(16,185,129,.12); color:var(--emerald); border:1px solid rgba(16,185,129,.25); }
+
+/* ── DIVIDER ── */
+hr.divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:60px 0; }
+
+/* ── FADE IN ── */
+.fade-in { opacity:0; transform:translateY(24px); transition:.6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s} .d4{transition-delay:.4s}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--navy2);
+}
+footer p { color:var(--gray); font-size:.85rem; }
+footer strong { color:var(--gold); }
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav ul { display:none; }
+  .hero { padding:40px 24px; }
+  .hero-grid { grid-template-columns:1fr; gap:40px; }
+  .hero h1 { font-size:2rem; }
+  .hero-visual { display:none; }
+  section { padding:0 16px; }
+}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html" class="active">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag tag-gold"><i class="fas fa-book-open"></i> 3 Modules</span>
+  <h1>Les <em>Cours</em></h1>
+  <p>Leçons structurées par module — téléchargez les PDF ou lisez en ligne.</p>
+</div>
+
+<section>
+  <div class="cards-grid">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-gold"><i class="fas fa-balance-scale"></i></div>
+      <span class="tag tag-gold">Module 1</span>
+      <h3>Microéconomie</h3>
+      <p>Offre, demande, équilibre de marché, élasticités, structures de marché (concurrence, monopole, oligopole).</p>
+      <a href="pdf/cours_microeconomie.pdf" class="btn btn-gold"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-chart-line"></i></div>
+      <span class="tag tag-em">Module 2</span>
+      <h3>Macroéconomie</h3>
+      <p>PIB, inflation, chômage, politique budgétaire, politique monétaire, croissance économique et cycles.</p>
+      <a href="pdf/cours_macroeconomie.pdf" class="btn btn-em"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-blue"><i class="fas fa-calculator"></i></div>
+      <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);">Module 3</span>
+      <h3>Statistiques</h3>
+      <p>Probabilités, distributions, séries temporelles, corrélation et régression linéaire pour l'économie.</p>
+      <a href="pdf/cours_statistiques.pdf" class="btn btn-ghost"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examens — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero{background:linear-gradient(135deg,#0c1020,#13183a);padding:60px 24px 50px;text-align:center;border-bottom:1px solid rgba(59,130,246,.15);}
+    .page-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;margin-bottom:12px;}
+    .page-hero h1 em{color:#60a5fa;font-style:normal;}
+    .page-hero p{color:var(--gray);max-width:500px;margin:0 auto;}
+    .exam-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    @media(max-width:640px){.exam-row{grid-template-columns:1fr;}}
+    .year-tag{display:inline-block;background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);border-radius:20px;padding:3px 10px;font-size:.7rem;font-weight:700;margin-bottom:12px;}
+  @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --navy3:   #1a3260;
+  --gold:    #c9a84c;
+  --gold2:   #e8c97a;
+  --emerald: #10b981;
+  --em-light:#d1fae5;
+  --white:   #ffffff;
+  --gray:    #94a3b8;
+  --light:   #f1f5f9;
+  --card-bg: #0d1f3c;
+  --radius:  14px;
+  --shadow:  0 8px 32px rgba(0,0,0,0.35);
+  --trans:   all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+  padding-top: 72px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── HEADER ── */
+header {
+  position: fixed; top:0; left:0; right:0; z-index:1000;
+  height: 72px;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,.2);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5em;
+}
+.logo {
+  display: flex; align-items: center; gap: .7em;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items:center; justify-content:center;
+  font-size: 1.25rem; font-weight: 900; color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 4px 14px rgba(201,168,76,.4);
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text strong {
+  display: block; font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; color: var(--white);
+}
+.logo-text span { font-size: .72rem; color: var(--gold); letter-spacing: .5px; text-transform: uppercase; }
+
+nav ul { list-style:none; display:flex; gap:.2em; }
+nav a {
+  color: var(--gray); text-decoration:none; font-size:.88rem; font-weight:600;
+  padding: 8px 16px; border-radius: 8px; transition: var(--trans);
+  letter-spacing: .3px;
+}
+nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
+nav a.active {
+  color: var(--navy); background: var(--gold);
+  box-shadow: 0 4px 14px rgba(201,168,76,.35);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 480px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 50%, #0c1e40 100%);
+  padding: 80px 60px;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 50%, rgba(201,168,76,.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(16,185,129,.08) 0%, transparent 60%);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  max-width: 1100px; margin: 0 auto; position: relative; z-index:1; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3);
+  border-radius: 20px; padding: 5px 14px; margin-bottom: 20px;
+  font-size: .78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem; font-weight: 900; line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero p { color: var(--gray); font-size: 1rem; max-width: 440px; margin-bottom: 32px; }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 8px;
+}
+.stat { border-left: 3px solid var(--gold); padding-left: 14px; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); line-height:1; }
+.stat-lbl { font-size: .72rem; color: var(--gray); text-transform: uppercase; letter-spacing: .5px; margin-top:3px; }
+
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-chart {
+  width: 100%; max-width: 340px; aspect-ratio: 1;
+  background: var(--card-bg);
+  border: 1px solid rgba(201,168,76,.2);
+  border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 10px;
+}
+.hero-chart-title { font-size: .78rem; color: var(--gold); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.bar-row { display:flex; align-items:center; gap:10px; }
+.bar-label { font-size:.72rem; color: var(--gray); width:60px; flex-shrink:0; text-align:right; }
+.bar-track { flex:1; height:10px; background:rgba(255,255,255,.06); border-radius:5px; overflow:hidden; }
+.bar-fill { height:100%; border-radius:5px; animation: growBar 1.2s ease forwards; transform-origin:left; }
+@keyframes growBar { from{width:0} }
+.bar-fill.gold    { background: linear-gradient(90deg,var(--gold),var(--gold2)); }
+.bar-fill.em      { background: linear-gradient(90deg,var(--emerald),#34d399); }
+.bar-fill.blue    { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.bar-fill.red     { background: linear-gradient(90deg,#ef4444,#f87171); }
+
+/* ── SECTION ── */
+section { max-width:1100px; margin:60px auto; padding:0 24px; }
+.section-label {
+  font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px;
+  color:var(--gold); font-weight:700; margin-bottom:10px;
+  display:flex; align-items:center; gap:8px;
+}
+.section-label::before { content:''; width:24px; height:2px; background:var(--gold); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem; font-weight:900; margin-bottom:8px;
+}
+.section-sub { color:var(--gray); font-size:.9rem; margin-bottom:40px; }
+
+/* ── CARDS GRID ── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: var(--trans);
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(135deg, rgba(201,168,76,.06) 0%, transparent 60%);
+  opacity:0; transition:var(--trans);
+}
+.card:hover { transform:translateY(-6px); border-color:rgba(201,168,76,.35); box-shadow:0 20px 50px rgba(0,0,0,.4); }
+.card:hover::before { opacity:1; }
+
+.card-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.icon-gold { background:rgba(201,168,76,.15); color:var(--gold); }
+.icon-em   { background:rgba(16,185,129,.12); color:var(--emerald); }
+.icon-blue { background:rgba(59,130,246,.12); color:#60a5fa; }
+.icon-red  { background:rgba(239,68,68,.12); color:#f87171; }
+.icon-pur  { background:rgba(168,85,247,.12); color:#c084fc; }
+
+.card h3 { font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.card p  { font-size:.85rem; color:var(--gray); line-height:1.65; margin-bottom:20px; }
+
+.btn {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:9px 20px; border-radius:8px; border:none;
+  font-size:.84rem; font-weight:700; text-decoration:none;
+  cursor:pointer; transition:var(--trans);
+  letter-spacing:.3px;
+}
+.btn-gold  { background:var(--gold); color:var(--navy); box-shadow:0 4px 14px rgba(201,168,76,.3); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); }
+.btn-em    { background:var(--emerald); color:#fff; box-shadow:0 4px 14px rgba(16,185,129,.3); }
+.btn-em:hover { background:#059669; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--gold); border:1.5px solid var(--gold); }
+.btn-outline:hover { background:rgba(201,168,76,.1); }
+.btn-ghost  { background:rgba(255,255,255,.07); color:var(--white); }
+.btn-ghost:hover { background:rgba(255,255,255,.14); }
+
+/* ── TAG ── */
+.tag {
+  display:inline-block; padding:3px 10px; border-radius:20px;
+  font-size:.7rem; font-weight:700; letter-spacing:.4px;
+  margin-bottom:12px;
+}
+.tag-gold { background:rgba(201,168,76,.15); color:var(--gold); border:1px solid rgba(201,168,76,.3); }
+.tag-em   { background:rgba(16,185,129,.12); color:var(--emerald); border:1px solid rgba(16,185,129,.25); }
+
+/* ── DIVIDER ── */
+hr.divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:60px 0; }
+
+/* ── FADE IN ── */
+.fade-in { opacity:0; transform:translateY(24px); transition:.6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s} .d4{transition-delay:.4s}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--navy2);
+}
+footer p { color:var(--gray); font-size:.85rem; }
+footer strong { color:var(--gold); }
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav ul { display:none; }
+  .hero { padding:40px 24px; }
+  .hero-grid { grid-template-columns:1fr; gap:40px; }
+  .hero h1 { font-size:2rem; }
+  .hero-visual { display:none; }
+  section { padding:0 16px; }
+}
+  </style>
+
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html" class="active">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);margin-bottom:14px;display:inline-block;"><i class="fas fa-file-alt"></i> Annales officielles</span>
+  <h1>Les <em>Examens</em></h1>
+  <p>Sujets des années précédentes avec corrigés détaillés pour s'entraîner dans les conditions réelles.</p>
+</div>
+
+<section>
+  <div class="section-label">Semestre 1</div>
+  <div class="section-title">Examens de Contrôle</div>
+  <div class="section-sub" style="margin-bottom:24px;">Sujets de contrôle continu avec leurs corrigés.</div>
+  <div class="exam-row">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-blue"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Microéconomie</h3>
+      <p>Marché concurrentiel, surplus du consommateur et producteur, effets des taxes et subventions.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_micro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_micro_2024.pdf" class="btn btn-gold" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Macroéconomie</h3>
+      <p>Équilibre IS-LM, politique budgétaire expansionniste, effet d'éviction et multiplicateur keynésien.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_macro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_macro_2024.pdf" class="btn btn-em" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-gold"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Statistiques</h3>
+      <p>Régression linéaire simple, coefficient de corrélation, prévision et intervalles de confiance.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_stat_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_stat_2024.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d4">
+      <div class="card-icon icon-pur"><i class="fas fa-star"></i></div>
+      <span class="year-tag">2023 — Final</span>
+      <h3>Examen Final 2023</h3>
+      <p>Examen de fin d'année couvrant tous les modules — microéconomie, macroéconomie et statistiques.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_final_2023.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_final_2023.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const bs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examens — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero{background:linear-gradient(135deg,#0c1020,#13183a);padding:60px 24px 50px;text-align:center;border-bottom:1px solid rgba(59,130,246,.15);}
+    .page-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;margin-bottom:12px;}
+    .page-hero h1 em{color:#60a5fa;font-style:normal;}
+    .page-hero p{color:var(--gray);max-width:500px;margin:0 auto;}
+    .exam-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    @media(max-width:640px){.exam-row{grid-template-columns:1fr;}}
+    .year-tag{display:inline-block;background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);border-radius:20px;padding:3px 10px;font-size:.7rem;font-weight:700;margin-bottom:12px;}
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --navy3:   #1a3260;
+  --gold:    #c9a84c;
+  --gold2:   #e8c97a;
+  --emerald: #10b981;
+  --em-light:#d1fae5;
+  --white:   #ffffff;
+  --gray:    #94a3b8;
+  --light:   #f1f5f9;
+  --card-bg: #0d1f3c;
+  --radius:  14px;
+  --shadow:  0 8px 32px rgba(0,0,0,0.35);
+  --trans:   all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+  padding-top: 72px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── HEADER ── */
+header {
+  position: fixed; top:0; left:0; right:0; z-index:1000;
+  height: 72px;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,.2);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5em;
+}
+.logo {
+  display: flex; align-items: center; gap: .7em;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items:center; justify-content:center;
+  font-size: 1.25rem; font-weight: 900; color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 4px 14px rgba(201,168,76,.4);
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text strong {
+  display: block; font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; color: var(--white);
+}
+.logo-text span { font-size: .72rem; color: var(--gold); letter-spacing: .5px; text-transform: uppercase; }
+
+nav ul { list-style:none; display:flex; gap:.2em; }
+nav a {
+  color: var(--gray); text-decoration:none; font-size:.88rem; font-weight:600;
+  padding: 8px 16px; border-radius: 8px; transition: var(--trans);
+  letter-spacing: .3px;
+}
+nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
+nav a.active {
+  color: var(--navy); background: var(--gold);
+  box-shadow: 0 4px 14px rgba(201,168,76,.35);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 480px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 50%, #0c1e40 100%);
+  padding: 80px 60px;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 50%, rgba(201,168,76,.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(16,185,129,.08) 0%, transparent 60%);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  max-width: 1100px; margin: 0 auto; position: relative; z-index:1; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3);
+  border-radius: 20px; padding: 5px 14px; margin-bottom: 20px;
+  font-size: .78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem; font-weight: 900; line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero p { color: var(--gray); font-size: 1rem; max-width: 440px; margin-bottom: 32px; }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 8px;
+}
+.stat { border-left: 3px solid var(--gold); padding-left: 14px; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); line-height:1; }
+.stat-lbl { font-size: .72rem; color: var(--gray); text-transform: uppercase; letter-spacing: .5px; margin-top:3px; }
+
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-chart {
+  width: 100%; max-width: 340px; aspect-ratio: 1;
+  background: var(--card-bg);
+  border: 1px solid rgba(201,168,76,.2);
+  border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 10px;
+}
+.hero-chart-title { font-size: .78rem; color: var(--gold); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.bar-row { display:flex; align-items:center; gap:10px; }
+.bar-label { font-size:.72rem; color: var(--gray); width:60px; flex-shrink:0; text-align:right; }
+.bar-track { flex:1; height:10px; background:rgba(255,255,255,.06); border-radius:5px; overflow:hidden; }
+.bar-fill { height:100%; border-radius:5px; animation: growBar 1.2s ease forwards; transform-origin:left; }
+@keyframes growBar { from{width:0} }
+.bar-fill.gold    { background: linear-gradient(90deg,var(--gold),var(--gold2)); }
+.bar-fill.em      { background: linear-gradient(90deg,var(--emerald),#34d399); }
+.bar-fill.blue    { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.bar-fill.red     { background: linear-gradient(90deg,#ef4444,#f87171); }
+
+/* ── SECTION ── */
+section { max-width:1100px; margin:60px auto; padding:0 24px; }
+.section-label {
+  font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px;
+  color:var(--gold); font-weight:700; margin-bottom:10px;
+  display:flex; align-items:center; gap:8px;
+}
+.section-label::before { content:''; width:24px; height:2px; background:var(--gold); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem; font-weight:900; margin-bottom:8px;
+}
+.section-sub { color:var(--gray); font-size:.9rem; margin-bottom:40px; }
+
+/* ── CARDS GRID ── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: var(--trans);
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(135deg, rgba(201,168,76,.06) 0%, transparent 60%);
+  opacity:0; transition:var(--trans);
+}
+.card:hover { transform:translateY(-6px); border-color:rgba(201,168,76,.35); box-shadow:0 20px 50px rgba(0,0,0,.4); }
+.card:hover::before { opacity:1; }
+
+.card-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.icon-gold { background:rgba(201,168,76,.15); color:var(--gold); }
+.icon-em   { background:rgba(16,185,129,.12); color:var(--emerald); }
+.icon-blue { background:rgba(59,130,246,.12); color:#60a5fa; }
+.icon-red  { background:rgba(239,68,68,.12); color:#f87171; }
+.icon-pur  { background:rgba(168,85,247,.12); color:#c084fc; }
+
+.card h3 { font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.card p  { font-size:.85rem; color:var(--gray); line-height:1.65; margin-bottom:20px; }
+
+.btn {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:9px 20px; border-radius:8px; border:none;
+  font-size:.84rem; font-weight:700; text-decoration:none;
+  cursor:pointer; transition:var(--trans);
+  letter-spacing:.3px;
+}
+.btn-gold  { background:var(--gold); color:var(--navy); box-shadow:0 4px 14px rgba(201,168,76,.3); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); }
+.btn-em    { background:var(--emerald); color:#fff; box-shadow:0 4px 14px rgba(16,185,129,.3); }
+.btn-em:hover { background:#059669; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--gold); border:1.5px solid var(--gold); }
+.btn-outline:hover { background:rgba(201,168,76,.1); }
+.btn-ghost  { background:rgba(255,255,255,.07); color:var(--white); }
+.btn-ghost:hover { background:rgba(255,255,255,.14); }
+
+/* ── TAG ── */
+.tag {
+  display:inline-block; padding:3px 10px; border-radius:20px;
+  font-size:.7rem; font-weight:700; letter-spacing:.4px;
+  margin-bottom:12px;
+}
+.tag-gold { background:rgba(201,168,76,.15); color:var(--gold); border:1px solid rgba(201,168,76,.3); }
+.tag-em   { background:rgba(16,185,129,.12); color:var(--emerald); border:1px solid rgba(16,185,129,.25); }
+
+/* ── DIVIDER ── */
+hr.divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:60px 0; }
+
+/* ── FADE IN ── */
+.fade-in { opacity:0; transform:translateY(24px); transition:.6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s} .d4{transition-delay:.4s}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--navy2);
+}
+footer p { color:var(--gray); font-size:.85rem; }
+footer strong { color:var(--gold); }
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav ul { display:none; }
+  .hero { padding:40px 24px; }
+  .hero-grid { grid-template-columns:1fr; gap:40px; }
+  .hero h1 { font-size:2rem; }
+  .hero-visual { display:none; }
+  section { padding:0 16px; }
+}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html" class="active">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);margin-bottom:14px;display:inline-block;"><i class="fas fa-file-alt"></i> Annales officielles</span>
+  <h1>Les <em>Examens</em></h1>
+  <p>Sujets des années précédentes avec corrigés détaillés pour s'entraîner dans les conditions réelles.</p>
+</div>
+
+<section>
+  <div class="section-label">Semestre 1</div>
+  <div class="section-title">Examens de Contrôle</div>
+  <div class="section-sub" style="margin-bottom:24px;">Sujets de contrôle continu avec leurs corrigés.</div>
+  <div class="exam-row">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-blue"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Microéconomie</h3>
+      <p>Marché concurrentiel, surplus du consommateur et producteur, effets des taxes et subventions.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_micro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_micro_2024.pdf" class="btn btn-gold" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Macroéconomie</h3>
+      <p>Équilibre IS-LM, politique budgétaire expansionniste, effet d'éviction et multiplicateur keynésien.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_macro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_macro_2024.pdf" class="btn btn-em" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-gold"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Statistiques</h3>
+      <p>Régression linéaire simple, coefficient de corrélation, prévision et intervalles de confiance.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_stat_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_stat_2024.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d4">
+      <div class="card-icon icon-pur"><i class="fas fa-star"></i></div>
+      <span class="year-tag">2023 — Final</span>
+      <h3>Examen Final 2023</h3>
+      <p>Examen de fin d'année couvrant tous les modules — microéconomie, macroéconomie et statistiques.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_final_2023.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_final_2023.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const os=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examens — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero{background:linear-gradient(135deg,#0c1020,#13183a);padding:60px 24px 50px;text-align:center;border-bottom:1px solid rgba(59,130,246,.15);}
+    .page-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;margin-bottom:12px;}
+    .page-hero h1 em{color:#60a5fa;font-style:normal;}
+    .page-hero p{color:var(--gray);max-width:500px;margin:0 auto;}
+    .exam-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    @media(max-width:640px){.exam-row{grid-template-columns:1fr;}}
+    .year-tag{display:inline-block;background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);border-radius:20px;padding:3px 10px;font-size:.7rem;font-weight:700;margin-bottom:12px;}
+
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+  --navy:    #0a1628;
+  --navy2:   #0f2044;
+  --navy3:   #1a3260;
+  --gold:    #c9a84c;
+  --gold2:   #e8c97a;
+  --emerald: #10b981;
+  --em-light:#d1fae5;
+  --white:   #ffffff;
+  --gray:    #94a3b8;
+  --light:   #f1f5f9;
+  --card-bg: #0d1f3c;
+  --radius:  14px;
+  --shadow:  0 8px 32px rgba(0,0,0,0.35);
+  --trans:   all 0.3s cubic-bezier(.4,0,.2,1);
+}
+
+*, *::before, *::after { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'Inter', sans-serif;
+  background: var(--navy);
+  color: var(--white);
+  line-height: 1.7;
+  padding-top: 72px;
+}
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: var(--navy2); }
+::-webkit-scrollbar-thumb { background: var(--gold); border-radius: 3px; }
+
+/* ── HEADER ── */
+header {
+  position: fixed; top:0; left:0; right:0; z-index:1000;
+  height: 72px;
+  background: rgba(10,22,40,0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(201,168,76,.2);
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 0 2.5em;
+}
+.logo {
+  display: flex; align-items: center; gap: .7em;
+  text-decoration: none;
+}
+.logo-icon {
+  width: 42px; height: 42px; border-radius: 10px;
+  background: linear-gradient(135deg, var(--gold), var(--gold2));
+  display: flex; align-items:center; justify-content:center;
+  font-size: 1.25rem; font-weight: 900; color: var(--navy);
+  font-family: 'Playfair Display', serif;
+  box-shadow: 0 4px 14px rgba(201,168,76,.4);
+  flex-shrink: 0;
+}
+.logo-text { line-height: 1.2; }
+.logo-text strong {
+  display: block; font-family: 'Playfair Display', serif;
+  font-size: 1.05rem; color: var(--white);
+}
+.logo-text span { font-size: .72rem; color: var(--gold); letter-spacing: .5px; text-transform: uppercase; }
+
+nav ul { list-style:none; display:flex; gap:.2em; }
+nav a {
+  color: var(--gray); text-decoration:none; font-size:.88rem; font-weight:600;
+  padding: 8px 16px; border-radius: 8px; transition: var(--trans);
+  letter-spacing: .3px;
+}
+nav a:hover { color: var(--white); background: rgba(255,255,255,.08); }
+nav a.active {
+  color: var(--navy); background: var(--gold);
+  box-shadow: 0 4px 14px rgba(201,168,76,.35);
+}
+
+/* ── HERO ── */
+.hero {
+  position: relative; overflow: hidden;
+  min-height: 480px;
+  display: flex; align-items: center;
+  background: linear-gradient(135deg, var(--navy) 0%, var(--navy2) 50%, #0c1e40 100%);
+  padding: 80px 60px;
+}
+.hero::before {
+  content: ''; position: absolute; inset: 0;
+  background:
+    radial-gradient(ellipse 60% 80% at 80% 50%, rgba(201,168,76,.12) 0%, transparent 70%),
+    radial-gradient(ellipse 40% 60% at 10% 80%, rgba(16,185,129,.08) 0%, transparent 60%);
+}
+.hero-grid {
+  display: grid; grid-template-columns: 1fr 1fr; gap: 60px;
+  max-width: 1100px; margin: 0 auto; position: relative; z-index:1; width: 100%;
+}
+.hero-eyebrow {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: rgba(201,168,76,.15); border: 1px solid rgba(201,168,76,.3);
+  border-radius: 20px; padding: 5px 14px; margin-bottom: 20px;
+  font-size: .78rem; font-weight: 700; color: var(--gold); text-transform: uppercase; letter-spacing: 1px;
+}
+.hero h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem; font-weight: 900; line-height: 1.15;
+  margin-bottom: 16px;
+}
+.hero h1 em { color: var(--gold); font-style: normal; }
+.hero p { color: var(--gray); font-size: 1rem; max-width: 440px; margin-bottom: 32px; }
+
+.hero-stats {
+  display: flex; gap: 32px; margin-top: 8px;
+}
+.stat { border-left: 3px solid var(--gold); padding-left: 14px; }
+.stat-num { font-family: 'Playfair Display', serif; font-size: 1.8rem; font-weight: 900; color: var(--gold); line-height:1; }
+.stat-lbl { font-size: .72rem; color: var(--gray); text-transform: uppercase; letter-spacing: .5px; margin-top:3px; }
+
+.hero-visual {
+  display: flex; align-items: center; justify-content: center;
+}
+.hero-chart {
+  width: 100%; max-width: 340px; aspect-ratio: 1;
+  background: var(--card-bg);
+  border: 1px solid rgba(201,168,76,.2);
+  border-radius: 24px; padding: 28px;
+  box-shadow: var(--shadow);
+  display: flex; flex-direction: column; justify-content: flex-end; gap: 10px;
+}
+.hero-chart-title { font-size: .78rem; color: var(--gold); text-transform:uppercase; letter-spacing:.5px; margin-bottom:8px; }
+.bar-row { display:flex; align-items:center; gap:10px; }
+.bar-label { font-size:.72rem; color: var(--gray); width:60px; flex-shrink:0; text-align:right; }
+.bar-track { flex:1; height:10px; background:rgba(255,255,255,.06); border-radius:5px; overflow:hidden; }
+.bar-fill { height:100%; border-radius:5px; animation: growBar 1.2s ease forwards; transform-origin:left; }
+@keyframes growBar { from{width:0} }
+.bar-fill.gold    { background: linear-gradient(90deg,var(--gold),var(--gold2)); }
+.bar-fill.em      { background: linear-gradient(90deg,var(--emerald),#34d399); }
+.bar-fill.blue    { background: linear-gradient(90deg,#3b82f6,#60a5fa); }
+.bar-fill.red     { background: linear-gradient(90deg,#ef4444,#f87171); }
+
+/* ── SECTION ── */
+section { max-width:1100px; margin:60px auto; padding:0 24px; }
+.section-label {
+  font-size:.72rem; text-transform:uppercase; letter-spacing:1.5px;
+  color:var(--gold); font-weight:700; margin-bottom:10px;
+  display:flex; align-items:center; gap:8px;
+}
+.section-label::before { content:''; width:24px; height:2px; background:var(--gold); }
+.section-title {
+  font-family:'Playfair Display',serif;
+  font-size:2rem; font-weight:900; margin-bottom:8px;
+}
+.section-sub { color:var(--gray); font-size:.9rem; margin-bottom:40px; }
+
+/* ── CARDS GRID ── */
+.cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px,1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card-bg);
+  border: 1px solid rgba(255,255,255,.07);
+  border-radius: var(--radius);
+  padding: 28px 26px;
+  transition: var(--trans);
+  position: relative; overflow: hidden;
+}
+.card::before {
+  content:''; position:absolute; inset:0;
+  background: linear-gradient(135deg, rgba(201,168,76,.06) 0%, transparent 60%);
+  opacity:0; transition:var(--trans);
+}
+.card:hover { transform:translateY(-6px); border-color:rgba(201,168,76,.35); box-shadow:0 20px 50px rgba(0,0,0,.4); }
+.card:hover::before { opacity:1; }
+
+.card-icon {
+  width:52px; height:52px; border-radius:12px; margin-bottom:18px;
+  display:flex; align-items:center; justify-content:center;
+  font-size:1.5rem;
+}
+.icon-gold { background:rgba(201,168,76,.15); color:var(--gold); }
+.icon-em   { background:rgba(16,185,129,.12); color:var(--emerald); }
+.icon-blue { background:rgba(59,130,246,.12); color:#60a5fa; }
+.icon-red  { background:rgba(239,68,68,.12); color:#f87171; }
+.icon-pur  { background:rgba(168,85,247,.12); color:#c084fc; }
+
+.card h3 { font-size:1.05rem; font-weight:700; margin-bottom:8px; }
+.card p  { font-size:.85rem; color:var(--gray); line-height:1.65; margin-bottom:20px; }
+
+.btn {
+  display:inline-flex; align-items:center; gap:7px;
+  padding:9px 20px; border-radius:8px; border:none;
+  font-size:.84rem; font-weight:700; text-decoration:none;
+  cursor:pointer; transition:var(--trans);
+  letter-spacing:.3px;
+}
+.btn-gold  { background:var(--gold); color:var(--navy); box-shadow:0 4px 14px rgba(201,168,76,.3); }
+.btn-gold:hover { background:var(--gold2); transform:translateY(-2px); }
+.btn-em    { background:var(--emerald); color:#fff; box-shadow:0 4px 14px rgba(16,185,129,.3); }
+.btn-em:hover { background:#059669; transform:translateY(-2px); }
+.btn-outline { background:transparent; color:var(--gold); border:1.5px solid var(--gold); }
+.btn-outline:hover { background:rgba(201,168,76,.1); }
+.btn-ghost  { background:rgba(255,255,255,.07); color:var(--white); }
+.btn-ghost:hover { background:rgba(255,255,255,.14); }
+
+/* ── TAG ── */
+.tag {
+  display:inline-block; padding:3px 10px; border-radius:20px;
+  font-size:.7rem; font-weight:700; letter-spacing:.4px;
+  margin-bottom:12px;
+}
+.tag-gold { background:rgba(201,168,76,.15); color:var(--gold); border:1px solid rgba(201,168,76,.3); }
+.tag-em   { background:rgba(16,185,129,.12); color:var(--emerald); border:1px solid rgba(16,185,129,.25); }
+
+/* ── DIVIDER ── */
+hr.divider { border:none; border-top:1px solid rgba(255,255,255,.07); margin:60px 0; }
+
+/* ── FADE IN ── */
+.fade-in { opacity:0; transform:translateY(24px); transition:.6s ease; }
+.fade-in.visible { opacity:1; transform:translateY(0); }
+.d1{transition-delay:.1s} .d2{transition-delay:.2s} .d3{transition-delay:.3s} .d4{transition-delay:.4s}
+
+/* ── FOOTER ── */
+footer {
+  border-top: 1px solid rgba(255,255,255,.07);
+  padding: 32px 24px;
+  text-align: center;
+  background: var(--navy2);
+}
+footer p { color:var(--gray); font-size:.85rem; }
+footer strong { color:var(--gold); }
+
+/* ── MOBILE ── */
+@media(max-width:768px){
+  nav ul { display:none; }
+  .hero { padding:40px 24px; }
+  .hero-grid { grid-template-columns:1fr; gap:40px; }
+  .hero h1 { font-size:2rem; }
+  .hero-visual { display:none; }
+  section { padding:0 16px; }
+}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html" class="active">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);margin-bottom:14px;display:inline-block;"><i class="fas fa-file-alt"></i> Annales officielles</span>
+  <h1>Les <em>Examens</em></h1>
+  <p>Sujets des années précédentes avec corrigés détaillés pour s'entraîner dans les conditions réelles.</p>
+</div>
+
+<section>
+  <div class="section-label">Semestre 1</div>
+  <div class="section-title">Examens de Contrôle</div>
+  <div class="section-sub" style="margin-bottom:24px;">Sujets de contrôle continu avec leurs corrigés.</div>
+  <div class="exam-row">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-blue"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Microéconomie</h3>
+      <p>Marché concurrentiel, surplus du consommateur et producteur, effets des taxes et subventions.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_micro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_micro_2024.pdf" class="btn btn-gold" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Macroéconomie</h3>
+      <p>Équilibre IS-LM, politique budgétaire expansionniste, effet d'éviction et multiplicateur keynésien.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_macro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_macro_2024.pdf" class="btn btn-em" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-gold"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Statistiques</h3>
+      <p>Régression linéaire simple, coefficient de corrélation, prévision et intervalles de confiance.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_stat_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_stat_2024.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d4">
+      <div class="card-icon icon-pur"><i class="fas fa-star"></i></div>
+      <span class="year-tag">2023 — Final</span>
+      <h3>Examen Final 2023</h3>
+      <p>Examen de fin d'année couvrant tous les modules — microéconomie, macroéconomie et statistiques.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_final_2023.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_final_2023.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const obn=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>

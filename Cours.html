@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cours — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero { background:linear-gradient(135deg,var(--navy2),#0c2048); padding:60px 24px 50px; text-align:center; border-bottom:1px solid rgba(201,168,76,.15); }
+    .page-hero .tag-gold { margin-bottom:14px; }
+    .page-hero h1 { font-family:'Playfair Display',serif; font-size:2.6rem; font-weight:900; margin-bottom:12px; }
+    .page-hero h1 em { color:var(--gold); font-style:normal; }
+    .page-hero p { color:var(--gray); max-width:500px; margin:0 auto; }
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html" class="active">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag tag-gold"><i class="fas fa-book-open"></i> 3 Modules</span>
+  <h1>Les <em>Cours</em></h1>
+  <p>Leçons structurées par module — téléchargez les PDF ou lisez en ligne.</p>
+</div>
+
+<section>
+  <div class="cards-grid">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-gold"><i class="fas fa-balance-scale"></i></div>
+      <span class="tag tag-gold">Module 1</span>
+      <h3>Microéconomie</h3>
+      <p>Offre, demande, équilibre de marché, élasticités, structures de marché (concurrence, monopole, oligopole).</p>
+      <a href="pdf/cours_microeconomie.pdf" class="btn btn-gold"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-chart-line"></i></div>
+      <span class="tag tag-em">Module 2</span>
+      <h3>Macroéconomie</h3>
+      <p>PIB, inflation, chômage, politique budgétaire, politique monétaire, croissance économique et cycles.</p>
+      <a href="pdf/cours_macroeconomie.pdf" class="btn btn-em"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-blue"><i class="fas fa-calculator"></i></div>
+      <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);">Module 3</span>
+      <h3>Statistiques</h3>
+      <p>Probabilités, distributions, séries temporelles, corrélation et régression linéaire pour l'économie.</p>
+      <a href="pdf/cours_statistiques.pdf" class="btn btn-ghost"><i class="fas fa-download"></i> Télécharger PDF</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>

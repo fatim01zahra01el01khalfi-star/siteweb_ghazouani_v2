@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Examens — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero{background:linear-gradient(135deg,#0c1020,#13183a);padding:60px 24px 50px;text-align:center;border-bottom:1px solid rgba(59,130,246,.15);}
+    .page-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;margin-bottom:12px;}
+    .page-hero h1 em{color:#60a5fa;font-style:normal;}
+    .page-hero p{color:var(--gray);max-width:500px;margin:0 auto;}
+    .exam-row{display:grid;grid-template-columns:1fr 1fr;gap:20px;}
+    @media(max-width:640px){.exam-row{grid-template-columns:1fr;}}
+    .year-tag{display:inline-block;background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);border-radius:20px;padding:3px 10px;font-size:.7rem;font-weight:700;margin-bottom:12px;}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html" class="active">Examens</a></li>
+    <li><a href="Ressources.html">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag" style="background:rgba(59,130,246,.12);color:#60a5fa;border:1px solid rgba(59,130,246,.25);margin-bottom:14px;display:inline-block;"><i class="fas fa-file-alt"></i> Annales officielles</span>
+  <h1>Les <em>Examens</em></h1>
+  <p>Sujets des années précédentes avec corrigés détaillés pour s'entraîner dans les conditions réelles.</p>
+</div>
+
+<section>
+  <div class="section-label">Semestre 1</div>
+  <div class="section-title">Examens de Contrôle</div>
+  <div class="section-sub" style="margin-bottom:24px;">Sujets de contrôle continu avec leurs corrigés.</div>
+  <div class="exam-row">
+    <div class="card fade-in d1">
+      <div class="card-icon icon-blue"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Microéconomie</h3>
+      <p>Marché concurrentiel, surplus du consommateur et producteur, effets des taxes et subventions.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_micro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_micro_2024.pdf" class="btn btn-gold" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d2">
+      <div class="card-icon icon-em"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Macroéconomie</h3>
+      <p>Équilibre IS-LM, politique budgétaire expansionniste, effet d'éviction et multiplicateur keynésien.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_macro_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_macro_2024.pdf" class="btn btn-em" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d3">
+      <div class="card-icon icon-gold"><i class="fas fa-file-alt"></i></div>
+      <span class="year-tag">2024 — S1</span>
+      <h3>Contrôle Statistiques</h3>
+      <p>Régression linéaire simple, coefficient de corrélation, prévision et intervalles de confiance.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_stat_2024.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_stat_2024.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+    <div class="card fade-in d4">
+      <div class="card-icon icon-pur"><i class="fas fa-star"></i></div>
+      <span class="year-tag">2023 — Final</span>
+      <h3>Examen Final 2023</h3>
+      <p>Examen de fin d'année couvrant tous les modules — microéconomie, macroéconomie et statistiques.</p>
+      <div style="display:flex;gap:10px;flex-wrap:wrap;">
+        <a href="pdf/exam_final_2023.pdf" class="btn btn-ghost" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-eye"></i> Sujet</a>
+        <a href="pdf/corr_final_2023.pdf" class="btn btn-outline" style="font-size:.8rem;padding:7px 14px;"><i class="fas fa-check"></i> Corrigé</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>

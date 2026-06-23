@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ressources — H. Ghazouani</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <style>
+    .page-hero{background:linear-gradient(135deg,#160c24,#1e0f38);padding:60px 24px 50px;text-align:center;border-bottom:1px solid rgba(168,85,247,.15);}
+    .page-hero h1{font-family:'Playfair Display',serif;font-size:2.6rem;font-weight:900;margin-bottom:12px;}
+    .page-hero h1 em{color:#c084fc;font-style:normal;}
+    .page-hero p{color:var(--gray);max-width:500px;margin:0 auto;}
+    .res-link{display:flex;align-items:center;gap:16px;background:var(--card-bg);border:1px solid rgba(255,255,255,.07);border-radius:12px;padding:18px 22px;text-decoration:none;color:var(--white);transition:var(--trans);margin-bottom:12px;}
+    .res-link:hover{border-color:rgba(201,168,76,.35);transform:translateX(6px);background:#0f2548;}
+    .res-link .r-icon{width:44px;height:44px;border-radius:10px;display:flex;align-items:center;justify-content:center;font-size:1.2rem;flex-shrink:0;}
+    .res-link .r-title{font-weight:700;font-size:.95rem;margin-bottom:3px;}
+    .res-link .r-sub{font-size:.78rem;color:var(--gray);}
+    .res-link .r-arr{margin-left:auto;color:var(--gold);flex-shrink:0;}
+  </style>
+</head>
+<body>
+<header>
+  <a class="logo" href="accueil.html">
+    <div class="logo-icon">HG</div>
+    <div class="logo-text"><strong>H. Ghazouani</strong><span>Économie &amp; Gestion</span></div>
+  </a>
+  <nav><ul>
+    <li><a href="accueil.html">Accueil</a></li>
+    <li><a href="Cours.html">Cours</a></li>
+    <li><a href="Exercices.html">Exercices</a></li>
+    <li><a href="Examens.html">Examens</a></li>
+    <li><a href="Ressources.html" class="active">Ressources</a></li>
+  </ul></nav>
+</header>
+
+<div class="page-hero">
+  <span class="tag" style="background:rgba(168,85,247,.12);color:#c084fc;border:1px solid rgba(168,85,247,.25);margin-bottom:14px;display:inline-block;"><i class="fas fa-bookmark"></i> Bibliothèque</span>
+  <h1>Les <em>Ressources</em></h1>
+  <p>Livres de référence, vidéos pédagogiques et sites utiles pour approfondir vos connaissances.</p>
+</div>
+
+<section>
+  <div class="section-label">Livres recommandés</div>
+  <div class="section-title">Bibliographie</div>
+  <div class="section-sub" style="margin-bottom:24px;">Les manuels incontournables en économie.</div>
+  <div class="fade-in d1">
+    <a href="#" class="res-link">
+      <div class="r-icon icon-gold"><i class="fas fa-book"></i></div>
+      <div><div class="r-title">Principes d'économie — N. Gregory Mankiw</div><div class="r-sub">Le manuel de référence mondiale en microéconomie et macroéconomie.</div></div>
+      <i class="fas fa-external-link-alt r-arr"></i>
+    </a>
+    <a href="#" class="res-link">
+      <div class="r-icon icon-em"><i class="fas fa-book"></i></div>
+      <div><div class="r-title">Économie — Paul Samuelson &amp; William Nordhaus</div><div class="r-sub">L'un des manuels les plus complets pour l'économie générale.</div></div>
+      <i class="fas fa-external-link-alt r-arr"></i>
+    </a>
+    <a href="#" class="res-link">
+      <div class="r-icon icon-blue"><i class="fas fa-book"></i></div>
+      <div><div class="r-title">Statistiques pour économistes — Jean-Pierre Laffargue</div><div class="r-sub">Méthodes statistiques et économétriques appliquées à l'économie.</div></div>
+      <i class="fas fa-external-link-alt r-arr"></i>
+    </a>
+  </div>
+
+  <div class="section-label" style="margin-top:48px;">Vidéos &amp; MOOC</div>
+  <div class="section-title">Ressources en ligne</div>
+  <div class="section-sub" style="margin-bottom:24px;">Chaînes YouTube et plateformes de cours en ligne.</div>
+  <div class="cards-grid fade-in d2">
+    <div class="card">
+      <div class="card-icon icon-red"><i class="fab fa-youtube"></i></div>
+      <h3>Hank Green — CrashCourse</h3>
+      <p>Série de vidéos en anglais sur la microéconomie et macroéconomie — claire et accessible.</p>
+      <a href="https://youtube.com/@crashcourse" target="_blank" class="btn btn-ghost"><i class="fas fa-play"></i> Regarder</a>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-blue"><i class="fas fa-graduation-cap"></i></div>
+      <h3>Coursera — Économie</h3>
+      <p>Cours certifiants d'universités mondiales accessibles gratuitement en audit.</p>
+      <a href="https://coursera.org" target="_blank" class="btn btn-ghost"><i class="fas fa-external-link-alt"></i> Visiter</a>
+    </div>
+    <div class="card">
+      <div class="card-icon icon-pur"><i class="fas fa-globe"></i></div>
+      <h3>Khan Academy — Économie</h3>
+      <p>Exercices interactifs et vidéos pédagogiques en français sur tous les thèmes économiques.</p>
+      <a href="https://fr.khanacademy.org" target="_blank" class="btn btn-outline"><i class="fas fa-external-link-alt"></i> Visiter</a>
+    </div>
+  </div>
+</section>
+
+<hr class="divider">
+<footer><p>© 2026 <strong>Professeur Hassan Ghazouani</strong> — Économie &amp; Gestion</p></footer>
+<script>
+  const obs=new IntersectionObserver(e=>e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('visible')}),{threshold:.1});
+  document.querySelectorAll('.fade-in').forEach(el=>obs.observe(el));
+</script>
+</body></html>
